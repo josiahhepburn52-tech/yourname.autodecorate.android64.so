@@ -1,0 +1,75 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.2.0",
+	"id": "yourname.autodecorate",
+	"name": "Auto Decoration",
+	"developer": "yourname",
+	"description": "Art-style auto decoration with layered glow, gradient backdrops and teachable deco IDs.",
+	"tags": [
+		"universal",
+		"editor",
+		"enhancement"
+	],
+	"settings": {
+		"edge-offset": {
+			"type": "float",
+			"name": "Edge Offset",
+			"description": "How far decos sit from a block's center, in grid cells (1.0 = flush with the next cell).",
+			"default": 0.85,
+			"min": 0.3,
+			"max": 1.5
+		},
+		"jitter": {
+			"type": "float",
+			"name": "Position Jitter",
+			"description": "Random sideways shift along the edge, in units.",
+			"default": 6,
+			"min": 0,
+			"max": 15
+		},
+		"glow-strength": {
+			"type": "float",
+			"name": "Glow Strength",
+			"description": "Multiplier for glow opacity set by the color triggers.",
+			"default": 1.0,
+			"min": 0,
+			"max": 2
+		},
+		"margin-x": {
+			"type": "int",
+			"name": "Backdrop Margin (X)",
+			"description": "Cells of backdrop added left and right of the selection.",
+			"default": 8,
+			"min": 0,
+			"max": 60
+		},
+		"margin-y": {
+			"type": "int",
+			"name": "Backdrop Margin (Y)",
+			"description": "Cells of backdrop added above and below the selection.",
+			"default": 6,
+			"min": 0,
+			"max": 60
+		},
+		"channel-start": {
+			"type": "int",
+			"name": "First Color Channel",
+			"description": "The mod uses 12 consecutive color channels starting here.",
+			"default": 901,
+			"min": 1,
+			"max": 980
+		},
+		"triggers-at-start": {
+			"type": "bool",
+			"name": "Triggers At Level Start",
+			"description": "Place the color triggers at the start of the level so they always fire.",
+			"default": true
+		}
+	}
+}
